@@ -17,11 +17,11 @@ order: 0
 
 Suomen Palikkaharrastajat ry on LEGO-harrastajien oma rekisteröity yhdistys. Yhdistys kokoaa yhteen LEGO-harrastajia, järjestää harrastusta tukevaa toimintaa, tukee jäseniään omien LEGO-tapahtumien järjestämisessä ja osallistuu muiden järjestämiin tapahtumiin. Pidämme palikoista monipuolisena harrastuksena – riippumatta LEGO-yhtiöstä.
 
+Lisää tietoa LEGO-harrastuksesta löydät esimerkiksi [Palikkatakomo ry:n kotisivuilta](https://www.palikkatakomo.org/). Palikkatakomo ry on Suomen virallinen LUG eli LEGO Users Group ja oma itsenäinen yhdistyksensä.
+
 ## Missä?
 
-Yhdistyksen jäseniä ja muita LEGO-harrastajia löydät netistä ainakin [Palikkatakomo ry:n Discord-palvelimelta](https://discord.gg/Xn9GWT485J) tai [Palikkatakomo ry:n foorumilta](https://www.palikkatakomo.org/forum/). Meitä näkyy myös livenä näyttelyissä ja muissa harrastukseen sopivissa tapahtumissa. Yhdistyksellä myös [oma keskustelualue](https://forum.palikkaharrastajat.fi) toiminnan suunnitteluun.
-
-PS. Lisää tietoa LEGO-harrastuksesta löydät myös [Palikkatakomo ry:n kotisivuilta](https://www.palikkatakomo.org/). Palikkatakomon on Suomen virallinen LUG eli LEGO Users Group.
+Yhdistyksen jäseniä ja muita LEGO-harrastajia löydät netistä ainakin [Palikkatakomo ry:n Discord-palvelimelta](https://discord.gg/Xn9GWT485J), [Palikkaseuran Discord-palvelimelta](https://discord.gg/BthkDWYBGt) tai [Palikkatakomo ry:n foorumilta](https://www.palikkatakomo.org/forum/). Meitä näkyy myös livenä näyttelyissä ja muissa harrastukseen sopivissa tapahtumissa. Yhdistyksellä myös [oma keskustelualue](https://forum.palikkaharrastajat.fi) toiminnan suunnitteluun, mutta yhdistys ei ylläpidä omaa kaikille avointa kesustelualuetta.
 
 ## Palvelut
 

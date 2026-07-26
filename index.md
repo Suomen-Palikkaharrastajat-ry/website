@@ -35,6 +35,12 @@ Juuri nyt yhdistys ylläpitää ja kehittää harrastuksesta tietoa jakavia verk
 
 </feature>
 
+<feature title="Palikkakartta" icon="map" href="https://kartta.palikkaharrastajat.fi">
+
+**Palikkakartta** on yhteisöllisesti ylläpidettävä karttapalvelu harrastukseen liittyvistä tapahtumista erityisesti Suomessa.
+
+</feature>
+
 <feature title="Palikkalinkit" icon="rss" href="https://linkit.palikkaharrastajat.fi/">
 
 **Palikkalinkit** on päivittyvä vilkaisu kotimaisten harrastajien tuottamaan sisältöön, ja sisältää myös muutaman noston kansainvälisestä tarjonnasta. Sivustolle voidaan lisätä julkisia "syötteitä" (RSS, ATOM, ...) tarjoavia palveluita ja sivustoja.

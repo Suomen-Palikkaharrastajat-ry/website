@@ -52,6 +52,10 @@ Päivittyvä vilkaisu kotimaisten harrastajien tuottamaan sisältöön.
 Jäsenet pääsevät mukaan rakentamaan harrastukseen liittyvää toimintaa Suomessa koostavaa Palikkakalenteria.
 </feature>
 
+<feature title="Palikkakartta" icon="map" href="https://kartta.palikkaharrastajat.fi">
+Jäsenet pääsevät mukaan rakentamaan harrastukseen liittiviä kohteita Suomessa listaavaa Palikkakarttaa.
+</feature>
+
 <feature title="Jäsenkortti" icon="user" href="https://kortti.palikkaharrastajat.fi/">
 Yhdistyksellä on käytössä sähköinen jäsenkortti, johon kirjaudutaan sähköpostiosoitteella – samalla tavalla kuin yhdistyksen keskustelualueelle.
 </feature>

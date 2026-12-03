@@ -8,10 +8,22 @@ order: 1
 
 # Ajankohtaista
 
+## Syyskokous la 19.12. klo 18
 
-## 29.4.2026 — Jäsenkirje 1 / 2026
+Suomen Palikkaharrastajat ry kutsuu jäsenensä sääntömääräiseen syyskokoukseen la 19.12.2026 klo 18. Kokous järjestetään Jitsi Meet -verkkokokouksena.
 
-[Lue tästä Suomen Palikkaharrastajat ry:n vuoden 2026 ensimmäinen jäsenkirje](jasenkirje).
+Kokouskutsu ja linkki kokoukseen toimitetaan tämän jäsenkirjeen yhteydessä sähköpostilla. Jos et ole vielä saanut sähköpostia, kirjoita meille: [palikkaharrastajatry@outlook.com](mailto:palikkaharrastajatry@outlook.com).
+
+Äänioikeus yhdistyksen kokouksissa on jäsenellä, joka on täyttänyt 15 vuotta ja maksanut kuluvan jäsenkauden jäsenmaksun viimeistään ennen kokouksen alkua.
+
+Jäsenmaksun voi maksaa osoitteessa [https://maksut.palikkaharrastajat.fi](https://maksut.palikkaharrastajat.fi). Jäsen katsotaan eronneeksi, jos hän ei ole kalenterivuoden loppuun mennessä maksanut vuodelle määrättyä jäsenmaksua.
+
+**Kiitos niin vuoden 2026 jäsenmaksun maksaneille kuin pian pois jättäytyville jäsenille!**
+
+
+## 3.12.2026 — Jäsenkirje 2 / 2026
+
+[Lue tästä Suomen Palikkaharrastajat ry:n vuoden 2026 toinen jäsenkirje](jasenkirje).
 
 Jos et saanut jäsenkirjettä sähköpostiisi tai kirje herättää kysyttävää, [lähetä meille sähköpostia](mailto:palikkaharrastajatry@outlook.com).
 

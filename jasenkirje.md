@@ -1,83 +1,54 @@
 ---
-title: "Jäsenkirje 1 / 2026"
-description: "Suomen Palikkaharrastajat ry:n jäsenkirje 1 / 2026"
+title: "Jäsenkirje 2 / 2026"
+description: "Suomen Palikkaharrastajat ry:n jäsenkirje 2 / 2026"
 published: true
 nav: false
 ---
 
-# Jäsenkirje 1 / 2026
+# Jäsenkirje 2 / 2026
 
-Iloista vappua! Tässä on Suomen Palikkaharrastajat ry:n vuoden 2026 ensimmäinen jäsenkirje. Jos kirje herättää kysyttävää, tavoitat yhdistyksen hallituksen varmimmin [sähköpostilla](mailto:palikkaharrastajatry@outlook.com).
+Iloista joulunodotusta! Tämä on Suomen Palikkaharrastajat ry:n vuoden 2026 toinen jäsenkirje, jonka pääsisältönä on joulukuun syyskokous ja yhdistyksen kuulumiset.
 
-<toc />
+## Syyskokous la 19.12. klo 18
 
-## Suomen Palikkaharrastajat ry
+Suomen Palikkaharrastajat ry kutsuu jäsenensä sääntömääräiseen syyskokoukseen la 19.12.2026 klo 18. Kokous järjestetään Jitsi Meet -verkkokokouksena.
 
-Aikaisemmin nimellä Suomen Palikkayhteisö ry tunnettu yhdistys on nyt Suomen Palikkaharrastajat ry. Uusi nimi hyväksyttiin yhdistyksen vuosikokouksessa 18.1. ja rekisteröitiin yhdistysrekisteriin 5.3. osana yhdistyksen [uusi sääntöjä](https://palikkaharrastajat.fi/saannot). Kotisivumme ovat nyt osoitteessa [palikkaharrastajat.fi](http://palikkaharrastajat.fi/) ja sähköpostiosoitteemme on [palikkaharrastajatry@outlook.com](mailto:palikkaharrastajat@outlook.com).
+Kokouskutsu ja linkki kokoukseen toimitetaan tämän jäsenkirjeen yhteydessä sähköpostilla. Jos et ole vielä saanut sähköpostia, kirjoita meille: [palikkaharrastajatry@outlook.com](mailto:palikkaharrastajatry@outlook.com).
 
-Suomen Palikkaharrastajat ry on nuori LEGO-harrastajien yhdistys, joka haluaa koota yhteen LEGO-harrastajia, järjestää harrastusta tukevaa toimintaa, tukea jäseniään LEGO-teemaisten tapahtumien järjestämisessä ja osallistua myös muiden järjestämiin tapahtumiin. Yhdistyksellä ei ole riippuvuuksia tai yhteyksiä LEGO-yhtiöön.
+Äänioikeus yhdistyksen kokouksissa on jäsenellä, joka on täyttänyt 15 vuotta ja maksanut kuluvan jäsenkauden jäsenmaksun viimeistään ennen kokouksen alkua.
 
+Jäsenmaksun voi maksaa osoitteessa [https://maksut.palikkaharrastajat.fi](https://maksut.palikkaharrastajat.fi). Jäsen katsotaan eronneeksi, jos hän ei ole kalenterivuoden loppuun mennessä maksanut vuodelle määrättyä jäsenmaksua.
 
-## Yhdistyksen toimintaa
+**Kiitos niin vuoden 2026 jäsenmaksun maksaneille kuin pian pois jättäytyville jäsenille!**
 
-Pienenä ja nuorena yhdistyksenä meillä on mahdollisuus kokeilla ja tehdä uusia asioita ilman perinteiden painolastia. Vuonna 2025 yhdistyksen perustajat halusivat järjestää tapahtumia. Tälle vuodelle tapahtumanjärjestäjiä ei ole löytynyt, joten kokeilemme muuta (ja mukaan voi tulla järjestämään lisää):
+## Mikä Palikkaharrastajat ry?
 
+Meidän tarkoituksena on edistää LEGO-harrastusta Suomessa. Yhdistys on olemassa jäsenilleen tämän tarkoituksen edistämiseksi jäseniään kiinnostavalla tavalla.
 
-### Palikkakalenteri
+Vuonna 2025 yhdistys järjesti perustajiensa voimin sekä koko perheen tapahtumia että harrastajien rakennuskilpailuja. Vuonna 2026 meissä ei ollut tapahtumanjärjestäjiä, mutta yhdistyksestä löytyi intoa kehittää harrastusta matalalla kynnyksellä tukevia verkkopalveluita.
 
-Olemme perustaneet kalenteripalvelun keräämään ja toivottavasti ajan myötä myös levittämään tietoa LEGO-harrastukseen liittyvistä tapahtumista Suomessa (ja lähialueilla). Mikään tapahtuma tai näyttely ei ole tähän kalenteriin liian pieni, ja myös menneistä tapahtumista kannattaa ilmoittaa:
+Ensi vuonna yhdistys voi taas kokeilla ja tehdä jotain muuta!
 
-[kalenteri.palikkaharrastajat.fi](https://kalenteri.palikkaharrastajat.fi/#/events)
+## Kartta, kalenteri, uutiskooste ja botti
 
-Pysyville näyttelyille, nähtävyyksille ja muille harrastukseen liittyville kohteille on suunnitteilla oma karttapalvelu. Kurkkaa myös kokeelliselle [Palikkalinkit](https://linkit.palikkaharrastajat.fi/) -sivustolle, jolle päivittyy virtaa muiden harrastajien julkaisuista – myös suomeksi.
+Tänä vuonna yhdistyksen ylläpitoon on rakennettu kaikkia harrastajia tukevat kartta- ja kalenteripalvelut, joihin tuotetaan sisältöä yhteistyössä muiden LEGO-harrastajien kanssa.
 
-Ensi lauantaina 2.5.2026 yhdistyksen jäseniä saattaa löytää [Lego- ja lastentapahtumasta Seinäjoella](https://panttilanpalikka.sumupstore.com/sivu/lego-ja-lastentapahtuma-252026).
+[**kalenteri.palikkaharrastajat.fi**](https://kalenteri.palikkaharrastajat.fi) -tapahtumakalenteri toimii sellaisenaan LEGO-harrastustapahtumista tiedottamiseen, mutta sivulta voi myös tilata tapahtumat esimerkiksi oman puhelimensa kalenteriin.
 
+[**kartta.palikkaharrastajat.fi**](https://kartta.palikkaharrastajat.fi) -teemakartta on otettu vasta käyttöön, mutta varmasti täydentyy jo ensi kesäksi kattavaksi avuksi LEGO-kohteiden lisäämiseksi kesäreissusuunnitelmiin.
 
-### Tapahtumapaketti
+[**linkit.palikkaharrastajat.fi**](https://linkit.palikkaharrastajat.fi) -koostesivusto sopii tarjottavaksi uudelle harrastajalle tai harrastuksesta kiinnostuneelle esimerkkinä siitä, mitä kaikkea LEGO-harrastuksessa voi on tarjolla. Lisäämme sivustolle mielellämme uusia tai sivustolta vielä puuttuvia kotimaisten sisällöntuottajien julkisia sisältösyötteitä. (Instagram ja Facebook valitettavasti erikseen kieltävät sisällön automaattisen koostamisen tällaiselle sivustolle.)
 
-Olemme kuulleet, että pieniin tapahtumiin ei ole aina helppoa löytää lainapalikoita rakenteluun. Yhdistyksellä on lahjoituksena saatuja sekalaisia LEGO-palikoita, joista on nyt pesty ja lajiteltu "pari laatikollista" (~16 kg) hyväkuntoisia rakennuspalikoita. Tämä määrä riittää rakentelupöydäksi pieniin tapahtumiin tai yksityistilaisuuksiin kuten synttäreille. Loppuvuodesta 2025 palikat olivatkin jo kertaalleen vuokralla.
+Lisäksi näiden edellä mainittujen palveluiden varaan yhdistyksellä on tarjota Discord-palvelinten käyttöön botti, joka tuo kalenterin tapahtumat suoraan Discord-palvelimen kalenteriin ja tarjoaa myös säännöllisen uutiskoosteen linkit-sivuston sisällöstä. Discord-botista voi kysyä lisää yhdistyksen sähköpostiosoitteesta.
 
-![{w-md mx-auto}Yksi laatikollinen palikoita](images/palikat-03.jpeg "Kuvassa yksi laatikollien palikoita.")
+Ensi vuosi tuo toivottavasti mukanaan paitsi näiden kehittymistä myös uusia kokeiluja.
 
-Palikat ovat luonnollisesti myös jäsenten lainattavissa, kunhan kuljetus ja huolto järjestyvät omakustanteisesti ilman kuluja yhdistykselle. [Kysy lisää sähköpostitse.](mailto:palikkaharrastajatry@outlook.com)
+## Kohti uutta vuotta!
 
-Jos olet kiinnostunut osallistumaan Tapahtumapaketti-idean kehittämiseen ja toteuttamiseen, [ota yhteyttä](mailto:palikkaharrastajatry@outlook.com) tai [tule keskustelualueelle](https://oppaat.palikkaharrastajat.fi/jasenpalvelut/keskustelualue). Olisi hienoa saada muutama tällainen paketti eri puolille Suomea – lainattavaksi jäsenille ja vuokrattavaksi muille.
+Jos kiinnostuit osallistumaan yhdistyksen toimintaan, meidän rauhallinen jäsenfoorumi löytyy osoitteesta [https://forum.palikkaharrastajat.fi](https://forum.palikkaharrastajat.fi). Kuvalliset kirjautumisohjeet löytyvät osoitteesta [https://oppaat.palikkaharrastajat.fi](https://oppaat.palikkaharrastajat.fi).
 
+Lopuksi meillä on tarjolla kokeellinen pienimuotoiseen rakenteluun kannustava merirosvohenkinen selainpeli [https://ohoi.palikkaharrastajat.fi](https://ohoi.palikkaharrastajat.fi).
 
-### Keskustelualue
+Hyvää joulun aikaa ja onnea uuteen vuoteen 2027!
 
-Vaikka yhdistys sai alkunsa Discord-yhteisöstä, yhdistyksellä ei toistaiseksi ole omaa Discord-palvelinta.
-
-Yhdistyksellä on jäsenille tarkoitettu keskustelualue osoitteessa [forum.palikkaharrastajat.fi](https://forum.palikkaharrastajat.fi), jonne voi kirjautua yhdistyksen jäsenrekisteriin ilmoitetulla sähköpostiosoitteella ([ohjeet](https://oppaat.palikkaharrastajat.fi/jasenpalvelut/keskustelualue)). Foorumilta löytyy ohjeet myös mobiilisovelluksen käyttöön, jolloin uusista viesteistä saa ilmoitukset suoraan puhelimeen.
-
-Discord-maailmassa yhdistyksen jäseniä löytyy ainakin [Palikkatakomo ry:n Discord-palvelimelta](https://discord.gg/Xn9GWT485J).
-
-
-### Rakennuskilpailut
-
-Haluamme järjestää myös tänä vuonna rakennuskilpailuja, mutta emme vain ole vielä ehtineet. Onneksi Palikkatakomo ry:llä on parhaillaan käynnissä myös harrastuksen alussa oleville sopiva ["Ammattilaiset työssään" (habitat-trio) -kilpailu](https://www.palikkatakomo.org/forum/read.php?21,49619). Kilpailuun osallistuminen ei vaadi Palikkatakomo ry:n jäsenyyttä.
-
-
-## Jäsenedut
-
-Ajantasaiset [jäsenedut löytyvät yhdistyksen kotisivuilta](https://palikkaharrastajat.fi/jasenyys) ja keskustelualueelta. Viime vuonna jäsenetuna oli alennuksia mm. useisiin BrickLink-kauppoihin. Alkuvuodesta 2026 olemme varmistaneet tälle vuodelle ainakin seuraavat edut:
-
-* [Grizzlies' Bricks](https://store.bricklink.com/tspio) tarjoaa 10–15 % alennuksen BrickLink-kaupassa tehdyistä ostoksista. Alennus ei koske settejä, joten älä lisää niitä samaan tilaukseen alennuskupongin kanssa.
-
-* [Joshua's Train Bricks](https://store.bricklink.com/joshuatrain) tarjoaa 10 % alennuksen BrickLink- tai BrickOwl-kaupoissa tehdyistä tilauksista. BrickOwl-koodi löytyy [yhdistyksen keskustelualueelta](https://oppaat.palikkaharrastajat.fi/jasenpalvelut/keskustelualue).
-
-* [Panttilan Palikka](https://panttilanpalikka.sumupstore.com/) tarjoaa 10–15 % alennuksen myymälässä tai BrickLink-kaupassa tehdyistä tilauksista. Alennus ei koske minifiguureja eikä settejä.
-
-**Jos et ole vielä saanut** Grizzlies' Bricks- tai Joshua's Train Bricks -kauppojen **kuponkeja*** BrickLink-tunnuksellesi, [ilmoita tunnuksesi yhdistyksen jäsenrekisteriin sähköpostilla](mailto:palikkaharrastajatry@outlook.com). Panttilan Palikan BrickLink-kupongin saat tarvittaessa pyytämällä sitä kaupan Contact-painikkeella.
-
-
-## Jäsenmaksu
-
-Yhdistyksen jäsenmaksu vuodelle 2026 on 10 euroa. Jäsenmaksu maksetaan yhdistyksen maksupalvelussa, ja lähetämme siitä erillisen viestin pian.
-
-Yhdistyksen sääntöjen mukaan jäsen katsotaan eronneeksi, jos jäsenmaksua ei ole maksettu kalenterivuoden loppuun mennessä.
-
----
-
-Suomen Palikkaharrastajat ry toivottaa aurinkoista kevättä ja hyvää kesää!
+**Suomen Palikkaharrastajat ry**
